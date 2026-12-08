@@ -1,0 +1,20 @@
+S001|Shake it Off|Taylor Swift|Pop|P01
+S002|Levitating|Dua Lipa|Pop|P01
+S003|Firework|Katy Perry|Pop|P01
+S004|As it Was|Harry Styles|Pop|P01
+S005|Don't Stop Believin|Journey|Rock|P02
+S006|Mr.Brightside|The Killers|Rock|P02
+S007|We Will Rock You|Queen|Rock|P02
+S008|Here Comes the Sun|The Beatles|Rock|P02
+S009|Take Me Home,Country Roads|John Denver|Country|P03
+S010|Jolene|Dolly Parton|Country|P03
+S011|Life is a Highway|Rascal Flatts|Country|P03
+S012|The Gambler|Kenny Rogers|Country|P03
+S013|Say My Name|Destiny's Child|R&B|P04
+S014|No Scrubs|TLC|R&B|P04
+S015|Ordinary People|John Legend|R&B|P04
+S016|Isn't She Lovely|Stevie Wonder|R&B|P04
+S017|Can't Stop the Feeling!|Justin Timberlake|Dance|P05
+S018|Dancing Queen|ABBA|Dance|P05
+S019|Wake Me Up|Avicii|Dance|P05
+S020|I Gotta Feeling|The Black Eyed Peas|Dance|P05
